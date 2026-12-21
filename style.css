@@ -11,3 +11,42 @@ a{color:var(--teal);text-underline-offset:4px}nav a,.logo,article a{text-decorat
         hyphens: auto;
     }
 }
+/* About page typography and layout */
+
+#about ~ p {
+    max-width: 720px;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 18px;
+    margin-bottom: 18px;
+    color: var(--ink);
+}
+
+#about ~ h2 {
+    margin-top: 42px;
+    margin-bottom: 16px;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+/* Desktop formatting */
+
+@media (min-width: 768px) {
+    #about ~ p {
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+    }
+}
+
+/* Mobile formatting */
+
+@media (max-width: 767px) {
+    #about ~ p {
+        text-align: left;
+        font-size: 16px;
+        line-height: 1.7;
+        margin-bottom: 16px;
+    }
+}
