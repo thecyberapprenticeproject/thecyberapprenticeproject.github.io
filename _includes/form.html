@@ -1,0 +1,11 @@
+{% if site.form_url != empty %}
+{% assign question = false %}{% if include.type == 'question' %}{% assign question = true %}{% endif %}
+<h2>{% if question %}Ask an Apprentice{% else %}Leave a comment{% endif %}</h2>
+<form method="post" action="{{ site.form_url | escape }}">
+<input type="hidden" name="page" value="{{ page.url | escape }}"><input type="hidden" name="kind" value="{{ include.type }}">
+<label>{% if question %}What would you like to ask?{% else %}Comment{% endif %}
+<textarea name="message" maxlength="2000" required rows="5"></textarea></label>
+<p>No name or email needed. Leave out personal and workplace details. Messages go to CAP through {{ site.form_url | split: '/' | slice: 2 | first | escape }}, which may record connection details.</p>
+<label><input type="checkbox" name="publication" value="yes" {% unless question %}required{% endunless %}> CAP may publish this {% if question %}question without my name{% else %}comment after review{% endif %}.</label>
+<button>Send {{ include.type }}</button></form>
+{% endif %}

@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<h1>{{ page.title | escape }}</h1>
+<p class="meta">{{ page.date | date: "%d %B %Y" }} · {{ content | number_of_words | plus: 199 | divided_by: 200 }} min read{% if page.updated %} · Updated {{ page.updated | date: "%d %B %Y" }}{% endif %}</p>
+<div id="contents"></div><section id="post">{{ content }}</section>
+{% for comment in site.data.comments %}{% if comment.path == page.url %}<blockquote>{{ comment.text | escape }}</blockquote>{% endif %}{% endfor %}
+{% include form.html type="comment" %}

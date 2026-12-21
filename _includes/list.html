@@ -1,0 +1,9 @@
+<div class="filters">
+<input type="search" id="search" placeholder="Search posts" aria-label="Search posts">
+<select aria-label="Category" id="category"><option value="">All categories</option>{% for item in site.categories %}<option>{{ item[0] | escape }}</option>{% endfor %}</select>
+<select aria-label="Tag" id="tag"><option value="">All tags</option>{% for item in site.tags %}<option>{{ item[0] | escape }}</option>{% endfor %}</select></div>
+{% for post in site.posts %}
+{% if page.section == nil or post.categories contains page.section %}
+<article data-category="{{ post.categories | jsonify | escape }}" data-tag="{{ post.tags | jsonify | escape }}"><time>{{ post.date | date: "%d %b %Y" }}</time><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><p>{{ post.summary | escape }}</p><span hidden>{{ post.content | strip_html | escape }} {{ post.tags | join: ' ' | escape }}</span></article>
+{% endif %}{% endfor %}
+<p id="none" role="status" hidden>No matching posts.</p>

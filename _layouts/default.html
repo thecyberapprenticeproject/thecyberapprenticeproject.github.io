@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | escape }} · CAP</title>
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+{% feed_meta %}
+{% if site.analytics_code != empty %}<script data-goatcounter="https://{{ site.analytics_code | escape }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
+</head><body>
+<script>try{document.body.classList.toggle('light',localStorage.cap==='light')}catch{}</script>
+<main><header><a class="logo" href="{{ '/' | relative_url }}" aria-label="CAP home">[<b>CAP</b>]</a>
+<nav>{% assign sections = 'Blog,Labs,Apprenticeships,Resources,About' | split: ',' %}
+{% for name in sections %}{% assign path = name | downcase | prepend: '/' | append: '/' %}{% if name == 'Blog' %}{% assign path = '/' %}{% endif %}
+<a href="{{ path | relative_url }}" {% if page.url == path %}aria-current="page"{% endif %}>{{ name }}</a>{% endfor %}
+<button id="theme">Light</button></nav></header>
+{{ content }}
+<footer><span>© CAP</span><a href="{{ '/archive/' | relative_url }}">Archive</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></footer></main>
+<script src="{{ '/blog.js' | relative_url }}"></script></body></html>

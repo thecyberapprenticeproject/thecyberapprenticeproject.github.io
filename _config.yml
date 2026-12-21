@@ -1,0 +1,10 @@
+title: The Cyber Apprentice Project
+author: CAP
+url: "https://thecyberapprenticeproject.github.io"
+baseurl: ""
+permalink: /posts/:title/
+plugins: [jekyll-feed]
+form_url: ""
+contact: ""
+analytics_code: ""
+exclude: [README.md, Gemfile, Gemfile.lock, template.md]
