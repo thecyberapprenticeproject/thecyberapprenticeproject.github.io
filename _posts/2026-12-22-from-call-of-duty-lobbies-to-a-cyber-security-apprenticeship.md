@@ -12,7 +12,7 @@ If you spent any reasonable amount of time in a Call of Duty lobby, chances are 
 
 Then you'd hear about groups taking down PlayStation and Xbox services and suddenly you were curious. How were people actually doing this? Why were they doing it? Who were these people and how on earth did they learn to do something like that?
 
-<img src="/assets/images/after-school.png" alt="A boy wearing a headset playing Call of Duty in a multiplayer lobby" style="display:block; width:400px; max-width:100%; height:auto; margin:30px auto; border:none; background:transparent;">
+<img src="/assets/images/apprentice%201.png" alt="A boy wearing a headset playing Call of Duty in a multiplayer lobby" style="display:block; width:400px; max-width:100%; height:auto; margin:30px auto; border:none; background:transparent;">
 
 If you told me back then that I would eventually end up working in cyber security, I probably would have been over the moon. A little confused about the history degree in between, mind you.
 
@@ -96,7 +96,7 @@ My knowledge was incredibly fragmented. Over the years I had picked up bits and 
 
 It certainly didn't help that I was surrounded by absolute wizards.
 
-<img src="/assets/images/then-came-the-wizards.png" alt="Two wizards sitting at a retro computer" style="display:block; width:400px; max-width:100%; height:auto; margin:30px auto; border:none; background:transparent;">
+<img src="/assets/images/apprentice%202.png" alt="Two wizards sitting at a retro computer" style="display:block; width:400px; max-width:100%; height:auto; margin:30px auto; border:none; background:transparent;">
 
 I found myself making some fairly unreasonable comparisons with people who had spent years developing their expertise, something I'm sure a few apprentices will be familiar with.
 
