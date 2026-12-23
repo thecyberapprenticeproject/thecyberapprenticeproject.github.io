@@ -102,4 +102,4 @@ Considering how much cyber security training can cost, particularly for those of
 
 You can get started with [KC7 Cyber](https://kc7cyber.com/) for free.
 
-If you do end up giving it a go, let me know how you get on.
+If you do end up giving it a go, let me know how what you think. 
