@@ -37,3 +37,94 @@ document.querySelectorAll('pre code').forEach(code=>{
  b.onclick=async()=>{try{await navigator.clipboard.writeText(code.textContent);b.textContent='Copied'}catch{b.textContent='Select the code and copy manually'}setTimeout(()=>b.textContent='Copy code',2200)}
  code.closest('pre').before(b)
 })
+// CAP image lightbox
+
+;(() => {
+  const post = document.querySelector('#post')
+  const viewer = document.createElement('dialog')
+
+  if (!post || !viewer.showModal) return
+
+  viewer.setAttribute('aria-label', 'Enlarged image')
+
+  viewer.innerHTML = `
+    <style>
+      #cap-viewer {
+        padding: 0;
+        border: 0;
+        background: transparent;
+        max-width: 96vw;
+        outline: none;
+      }
+
+      #cap-viewer::backdrop {
+        background: rgba(0, 0, 0, 0.88);
+        backdrop-filter: blur(4px);
+      }
+
+      #cap-viewer img {
+        display: block;
+        max-width: 95vw;
+        max-height: 85vh;
+        width: auto;
+        height: auto;
+        border-radius: 6px;
+        cursor: zoom-out;
+      }
+
+      #cap-viewer button {
+        display: block;
+        margin-left: auto;
+        padding: 12px;
+        color: #ffffff;
+        font-size: 24px;
+        background: none;
+        border: none;
+        cursor: pointer;
+      }
+
+      #cap-viewer button:hover {
+        color: #64debf;
+        text-decoration: none;
+      }
+
+      html:has(#cap-viewer[open]) {
+        overflow: hidden;
+      }
+    </style>
+
+    <button type="button" aria-label="Close image">×</button>
+    <img alt="">
+  `
+
+  viewer.id = 'cap-viewer'
+  document.body.append(viewer)
+
+  const large = viewer.querySelector('img')
+
+  viewer.onclick = () => viewer.close()
+
+  post.querySelectorAll('a[href] img').forEach(img => {
+    const link = img.closest('a')
+
+    if (link.href !== img.src) return
+
+    link.setAttribute('aria-haspopup', 'dialog')
+
+    link.addEventListener('click', event => {
+      if (
+        event.ctrlKey ||
+        event.metaKey ||
+        event.shiftKey ||
+        event.altKey
+      ) return
+
+      event.preventDefault()
+
+      large.src = img.src
+      large.alt = img.alt
+
+      viewer.showModal()
+    })
+  })
+})()
