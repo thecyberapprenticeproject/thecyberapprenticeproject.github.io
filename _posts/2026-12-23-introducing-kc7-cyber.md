@@ -42,7 +42,7 @@ These records are commonly referred to as logs.
 
 To make sense of all this information, KC7 makes use of Kusto Query Language (KQL), a language used to search and analyse large amounts of data. If you've ever used Microsoft Sentinel or Microsoft Defender, chances are you've already come across it.
 
-For anyone curious, this is what a simple KQL query looks like using some fictional data I've put together.
+For anyone curious, this is what a KQL query looks like using some fictional data.
 
 <a href="/assets/images/kc7query.webp" target="_blank" rel="noopener">
 <img src="/assets/images/kc7query.webp" alt="An example KQL query using fictional process event data and displaying the results in chronological order" loading="lazy" style="display:block;width:700px;max-width:100%;height:auto;margin:28px auto;border:0;border-radius:6px;box-shadow:none;background:transparent;cursor:zoom-in;">
