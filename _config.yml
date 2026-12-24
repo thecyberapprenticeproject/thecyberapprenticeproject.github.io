@@ -1,6 +1,6 @@
 title: The Cyber Apprentice Project
 author: CAP
-url: "https://thecyberapprenticeproject.github.io"
+url: "https://cyberapprenticeproject.com"
 baseurl: ""
 permalink: /posts/:title/
 plugins: [jekyll-feed]
