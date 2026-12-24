@@ -13,5 +13,5 @@
 <a href="{{ path | relative_url }}" {% if page.url == path %}aria-current="page"{% endif %}>{{ name }}</a>{% endfor %}
 <button id="theme">Light</button></nav></header>
 {{ content }}
-<footer><span>© CAP</span><a href="{{ '/archive/' | relative_url }}">Archive</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></footer></main>
+<footer><span>© 2026{% assign year = site.time | date: '%Y' %}{% if year != '2026' %}–{{ year }}{% endif %} The Cyber Apprentice Project. All rights reserved.</span><a href="{{ '/archive/' | relative_url }}">Archive</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></footer></main>
 <script src="{{ '/blog.js' | relative_url }}"></script>
