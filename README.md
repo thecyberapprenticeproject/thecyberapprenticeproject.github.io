@@ -28,4 +28,18 @@ If you've spotted a mistake, have a suggestion or would like to share your own e
 
 ---
 
-© The Cyber Apprentice Project
+## Copyright
+
+© 2026 The Cyber Apprentice Project. All rights reserved.
+
+Original articles, written content and other original material
+published as part of The Cyber Apprentice Project are protected
+by copyright.
+
+You're welcome to share links to articles. If you'd like to
+republish or adapt original material, please get in touch first.
+
+Third-party content, trademarks and screenshots remain the
+property of their respective owners.
+
+Nothing in this notice limits any rights permitted by law.
