@@ -9,14 +9,14 @@ permalink: /resources/
 
 [TryHackMe](https://tryhackme.com/) has guided rooms for beginners.
 
-[KC7 Cyber](https://kc7cyber.com/) lets you practise KQL and develop your analytical skills through fictional cyber security investigations, completely free of charge.
+[KC7 Cyber](https://kc7cyber.com/) offers free cyber security investigations using KQL.
 
 ## Finding an apprenticeship
 
 [Find an apprenticeship](https://www.gov.uk/apply-apprenticeship) lists vacancies in England.
 
-[UCAS](https://www.ucas.com/explore/search/apprenticeships) allows you to search for apprenticeships by industry and location.
+[UCAS](https://www.ucas.com/explore/search/apprenticeships) lists apprenticeship opportunities across the UK.
 
-[Not Going To Uni](https://notgoingtouni.co.uk/) lists apprenticeships and other alternatives to university.
+[Not Going To Uni](https://notgoingtouni.co.uk/) explores alternatives to university.
 
-[Higherin](https://higherin.com/search-jobs/apprenticeships), formerly RateMyApprenticeship, lists apprenticeship vacancies alongside reviews written by apprentices.
+[Higherin](https://higherin.com/search-jobs/apprenticeships) (formerly RateMyApprenticeship) offers vacancies and apprentice reviews.
