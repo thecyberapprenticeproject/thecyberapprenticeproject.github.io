@@ -1,25 +1,31 @@
-# CAP setup
+# The Cyber Apprentice Project
 
-The two posts, introduction, About page and links are suggested copy. Replace anything that doesn't reflect your own experience before going live. Remove the sample posts if you don't want them online. Never commit private drafts, reader submissions, credentials or workplace material to a public repository.
+[Visit the blog](https://thecyberapprenticeproject.github.io/)
 
-## First setup
+The Cyber Apprentice Project (CAP) is a personal cyber security blog documenting my experiences as an apprentice, what I'm learning along the way and some of the things I wish I knew when I was getting started.
 
-1. For an alias-only blog, check your GitHub username, profile, commit name and email before uploading. Use a separate alias account if appropriate.
-2. For a personal Pages site, use a repository named YOURUSERNAME.github.io. Copy the contents of this folder to the repository root, including the folders beginning with underscores. Don't upload the ZIP itself. Set url in _config.yml to "https://YOURUSERNAME.github.io". Leave baseurl empty. For a project site set baseurl to "/REPOSITORY" instead.
-3. To test locally with Ruby and Bundler installed, run `bundle install` and `bundle exec jekyll serve` in this folder. Open the address it prints. Check the filters, article links and RSS. Restart after editing _config.yml.
-4. When ready for public access, enable Pages in the repository settings using the main branch and root folder. Check the Pages build log and visit the site. A custom domain can wait.
+I started CAP to give myself somewhere to write about the things I find interesting in cyber security and hopefully provide something useful to others who are finding their way into the field.
 
-## New post
+## What I write about
 
-Copy template.md to _posts/YYYY-MM-DD-short-title.md. Change the date in the filename and replace the example title, summary, tags and body. Use categories: [Labs], [Apprenticeships] or [Blog]. A post can appear in both sections with [Labs, Apprenticeships]. Use updated: YYYY-MM-DD inside the header for revisions. Three or more second-level headings (##) create a contents list. Use fenced code blocks with a language name for highlighting. Commit the file once you want it public.
+- My experiences as a cyber security apprentice
+- Practical labs and security investigations
+- Tools, platforms and learning resources
+- Applying for apprenticeships and changing careers
+- Anything else in cyber security that catches my interest
 
-## Optional services
+## About the website
 
-All integrations are off. Set contact in _config.yml to an alias email if you want a public email link. Set form_url to a public HTTPS form endpoint accepting ordinary HTML POST submissions. Use a provider that accepts messages without an email field. Never use secret keys here. Check provider privacy and retention settings, add the relevant privacy information for readers, and send a test question and comment before sharing. There is no automatic publishing or reply service.
+The website is built using Jekyll, HTML, CSS and JavaScript, and is hosted through GitHub Pages.
 
-Review messages in your provider inbox. Questions without publication=yes stay private. With consent write an answer as an Apprenticeships post. To display a reviewed comment replace [] in _data/comments.yml with entries like these, quoting each value and using the article path without the domain or baseurl.
+The design takes inspiration from a personal notebook, with an emphasis on simplicity and readability.
 
-    - path: "/posts/lab-notes/"
-      text: "The last question helped me plan my next session."
+## Get in touch
 
-Only include consented public text. Remove identifying details. The site displays approved comments as plain text. The analytics_code option accepts a GoatCounter site code only. Leave it blank to keep tracking off.
+If you've spotted a mistake, have a suggestion or would like to share your own experience, feel free to get in touch.
+
+**Email:** thecyberapprenticeproject@outlook.com
+
+---
+
+© The Cyber Apprentice Project
