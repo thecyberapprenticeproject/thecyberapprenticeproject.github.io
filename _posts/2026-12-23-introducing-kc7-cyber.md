@@ -101,5 +101,3 @@ Just make sure you take the time to understand what you missed and how someone e
 Considering how much cyber security training can cost, particularly for those of us in the early stages of our careers, I'm very grateful that platforms like KC7 exist.
 
 You can get started with [KC7 Cyber](https://kc7cyber.com/) for free.
-
-If you do end up giving KC7 a go, let me know what you think at [thecyberapprenticeproject@outlook.com](mailto:thecyberapprenticeproject@outlook.com).
