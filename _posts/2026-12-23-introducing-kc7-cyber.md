@@ -3,7 +3,7 @@ layout: post
 title: "Introducing KC7 Cyber"
 categories: [Labs]
 tags: [KC7, KQL, blue team, security investigations]
-summary: "I came across KC7 Cyber on LinkedIn whilst looking for somewhere to practise my KQL skills. Having spent some time working through their investigations, I thought I'd share my experience."
+summary: "Investigating cyber attacks, searching through thousands of logs and getting some much-needed KQL practice, all without spending a penny."
 ---
 
 I think most people who have spent any reasonable amount of time looking for places to learn cyber security will be familiar with the word 'free' being used rather generously.
