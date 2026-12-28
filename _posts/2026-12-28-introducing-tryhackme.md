@@ -3,7 +3,7 @@ layout: post
 title: "Introducing TryHackMe"
 categories: [Labs]
 tags: [TryHackMe, cyber security, blue team, learning paths]
-summary: "I first came across TryHackMe on YouTube when I was looking for somewhere to gain practical experience in cyber security. Having used both the free and Premium versions, I thought I'd share my experience."
+summary: "How much can you learn on TryHackMe for free? My experience using the platform alongside my cyber security apprenticeship and whether I think Premium is worth paying for."
 ---
 
 I came across TryHackMe on YouTube when I was looking for places to learn cyber security. Almost every video I watched recommended it and considering I could sign up for free, I went ahead and created an account.
