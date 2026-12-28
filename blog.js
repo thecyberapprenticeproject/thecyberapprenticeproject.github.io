@@ -14,7 +14,7 @@ label()
 theme.onclick=()=>{let l=document.body.classList.toggle('light');label();try{localStorage.cap=l?'light':'dark'}catch{}}
 const search=document.querySelector('#search')
 if(search){
- const controls=['category','tag'].map(id=>document.getElementById(id))
+ const controls=[document.getElementById('category')].filter(Boolean)
  function filter(){
  let n=0
  for(const el of document.querySelectorAll('article')){
