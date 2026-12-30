@@ -50,3 +50,57 @@ a{color:var(--teal);text-underline-offset:4px}nav a,.logo,article a{text-decorat
         margin-bottom: 16px;
     }
 }
+/* CAP responsive navigation */
+
+header nav a {
+    white-space: nowrap;
+}
+
+/* Mobile and tablet navigation */
+
+@media (max-width: 760px) {
+
+    header {
+        position: relative;
+    }
+
+    header #theme {
+        position: absolute;
+        top: 14px;
+        right: 0;
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    header nav {
+        gap: 0 14px;
+    }
+
+    header nav a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+    }
+}
+
+/* Standard mobile devices */
+
+@media (max-width: 640px) {
+
+    header nav {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        justify-content: space-between;
+        column-gap: 10px;
+        row-gap: 0;
+    }
+}
+
+/* Smaller mobile devices */
+
+@media (max-width: 370px) {
+
+    header nav {
+        grid-template-columns: auto auto;
+    }
+}
