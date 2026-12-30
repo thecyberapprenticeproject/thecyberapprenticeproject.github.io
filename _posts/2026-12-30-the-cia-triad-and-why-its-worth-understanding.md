@@ -118,7 +118,7 @@ For example, if you're discussing a ransomware attack involving a retailer, you 
 
 You don't need to find a way of mentioning all three in every answer either. If there is no evidence to suggest that information was stolen or altered, there's nothing wrong with acknowledging that.
 
-For example, just because an organisation has taken its systems offline following a cyber attack doesn't necessarily mean the attackers were responsible for the outage. The organisation may have made that decision itself to contain the incident.
+It's also worth remembering that an organisation may have deliberately taken some of its systems offline to contain an incident. An outage following a cyber attack doesn't necessarily mean the attackers themselves caused it.
 
 I think it's easy to overlook some of the more straightforward theory when preparing for a cyber security interview, particularly when you're concerned about how technical the questions might be.
 
