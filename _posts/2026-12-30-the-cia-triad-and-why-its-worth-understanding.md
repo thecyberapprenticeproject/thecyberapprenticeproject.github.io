@@ -72,6 +72,8 @@ How much of that access do they still need?
 
 Without regularly reviewing those permissions, it's possible for somebody to accumulate access to a considerable amount of information they no longer have any reason to see. Depending on the permissions they've inherited along the way, they might also be able to amend or delete that information.
 
+The gradual accumulation of permissions beyond what somebody needs to carry out their current role is commonly referred to as **privilege creep**.
+
 We've already covered two of the three principles here.
 
 Likewise, an organisation might spend thousands of pounds backing up its data. At some point, somebody needs to establish whether those backups actually work, how long it would take to restore the data and whether the organisation could continue to operate in the meantime.
@@ -87,6 +89,8 @@ Ransomware is a good example of how all three principles can be affected during 
 </a>
 
 One of the more obvious consequences of a ransomware attack is the loss of availability. Files have been encrypted and depending on the extent of the attack, an organisation could find itself unable to deliver some of its services.
+
+The unauthorised encryption of those files can also affect their integrity, as the information has been modified without permission.
 
 It's also common for ransomware groups to steal information before encrypting it, threatening to publish the stolen data should the organisation refuse to pay a ransom. You may have come across the term double extortion when reading about some of these attacks.
 
@@ -114,7 +118,9 @@ For example, if you're discussing a ransomware attack involving a retailer, you 
 
 You don't need to find a way of mentioning all three in every answer either. If there is no evidence to suggest that information was stolen or altered, there's nothing wrong with acknowledging that.
 
-I think it's easy to overlook some of the more basic theory when preparing for a cyber security interview, particularly when you're concerned about how technical the questions might be.
+For example, just because an organisation has taken its systems offline following a cyber attack doesn't necessarily mean the attackers were responsible for the outage. The organisation may have made that decision itself to contain the incident.
+
+I think it's easy to overlook some of the more straightforward theory when preparing for a cyber security interview, particularly when you're concerned about how technical the questions might be.
 
 Being able to take something you've learnt and apply it to a situation you haven't necessarily encountered before is a good way of demonstrating how well you understand it.
 
